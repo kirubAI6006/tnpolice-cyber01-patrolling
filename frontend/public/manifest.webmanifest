@@ -1,0 +1,10 @@
+{
+  "name": "CPDI · Cyber Patrolling & Digital Intelligence",
+  "short_name": "CPDI",
+  "description": "Local-first cyber patrolling intelligence and human verification platform.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f5f3",
+  "theme_color": "#111214",
+  "orientation": "any"
+}

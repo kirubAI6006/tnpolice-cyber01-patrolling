@@ -1,0 +1,20 @@
+{"id":"g01","text":"Visit hxxps://fast-loan[.]xyz/apply and pay to quick.fee@ybl","expected":[["URL","fast-loan.xyz/apply"],["UPI","quick.fee@ybl"]]}
+{"id":"g02","text":"Contacted me on Telegram t.me/vip_stock_tips call +91 98765-43210","expected":[["TELEGRAM","t.me/vip_stock_tips"],["PHONE","+919876543210"]]}
+{"id":"g03","text":"Fake bank site sbi-kyc-update.in email support@sbi-kyc-update.in","expected":[["DOMAIN","sbi-kyc-update.in"],["EMAIL","support@sbi-kyc-update.in"]]}
+{"id":"g04","text":"WhatsApp wa.me/919123456789 and Instagram instagram.com/fake_store99","expected":[["WHATSAPP","wa.me/919123456789"],["INSTAGRAM","instagram.com/fake_store99"]]}
+{"id":"g05","text":"Facebook page facebook.com/lottery.prize.claim asked USDT to 0x52908400098527886E0F7030069857D2E4169EE7","expected":[["FACEBOOK","facebook.com/lottery.prize.claim"],["CRYPTO_WALLET","0x52908400098527886E0F7030069857D2E4169EE7"]]}
+{"id":"g06","text":"Indha link click pannen tneb-bill(dot)online payment ku pay.now@okaxis anupinen","expected":[["DOMAIN","tneb-bill.online"],["UPI","pay.now@okaxis"]]}
+{"id":"g07","text":"Customer care number 09876543211 said refund via https://refund-portal.co.in/claim","expected":[["PHONE","+919876543211"],["URL","refund-portal.co.in/claim"]]}
+{"id":"g08","text":"I misplaced my wallet at the bus stand yesterday and want to file a report.","expected":[]}
+{"id":"g09","text":"Received a normal SMS from my bank about monthly statement, no link or number.","expected":[]}
+{"id":"g10","text":"International caller +44 7911 123456 sent Telegram handle: @crypto_desk_01","expected":[["PHONE","+447911123456"],["TELEGRAM_HANDLE","@crypto_desk_01"]]}
+{"id":"g11","text":"Avanga sonna website easy-profit[dot]top la login pannen, Rs 25000 loss.","expected":[["DOMAIN","easy-profit.top"]]}
+{"id":"g12","text":"Part time job group chat.whatsapp.com/XyZaBcDeFgHiJkL123 asked fee to job.desk@paytm","expected":[["WHATSAPP","chat.whatsapp.com/xyzabcdefghijkl123"],["UPI","job.desk@paytm"]]}
+{"id":"g13","text":"Called from 98401 22334 claiming courier customs hold, email customs.desk@mail-alert.org","expected":[["PHONE","+919840122334"],["EMAIL","customs.desk@mail-alert.org"]]}
+{"id":"g14","text":"Sent BTC to bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq via https://coin-double.vip/deposit","expected":[["CRYPTO_WALLET","bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq"],["URL","coin-double.vip/deposit"]]}
+{"id":"g15","text":"No digital details remembered; victim will submit bank statement tomorrow.","expected":[]}
+{"id":"g16","text":"Fake electricity message: hxxp[:]//eb-disconnect[.]site/pay?id=99","expected":[["URL","eb-disconnect.site/pay?id=99"]]}
+{"id":"g17","text":"Telegram id: @tn_loan_agent07 asked Aadhaar and PAN via telegram.me/tn_loan_group","expected":[["TELEGRAM_HANDLE","@tn_loan_agent07"],["TELEGRAM","telegram.me/tn_loan_group"]]}
+{"id":"g18","text":"Intha number +91 88776 65544 ku call pannen, avanga insta instagram.com/gold_offers_tn anupinanga.","expected":[["PHONE","+918877665544"],["INSTAGRAM","instagram.com/gold_offers_tn"]]}
+{"id":"g19","text":"Order placed on mega-deals-mart.shop paid via merchant.pay@icici, no delivery received.","expected":[["DOMAIN","mega-deals-mart.shop"],["UPI","merchant.pay@icici"]]}
+{"id":"g20","text":"Enquiry only regarding cyber safety awareness camp at college campus.","expected":[]}

@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+data/database/
+data/evidence/
+data/uploads/
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+backups/
+*.tsbuildinfo
